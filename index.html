@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>初来乍到</title>
+<meta name="description" content="初来乍到">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background: #f6f5f2;
+    color: #1f1f1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    text-align: center;
+    max-width: 640px;
+    animation: fadeUp 0.9s ease-out both;
+  }
+
+  h1 {
+    font-size: clamp(2.6rem, 9vw, 5.5rem);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    line-height: 1.25;
+    margin-bottom: 1.6rem;
+  }
+
+  .rule {
+    width: 56px;
+    height: 2px;
+    background: #1f1f1f;
+    margin: 0 auto 1.6rem;
+    opacity: 0.85;
+  }
+
+  p {
+    font-size: clamp(0.95rem, 2.4vw, 1.1rem);
+    line-height: 1.9;
+    color: #6b6b6b;
+    letter-spacing: 0.06em;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    main {
+      animation: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <h1>初来乍到</h1>
+    <div class="rule"></div>
+    <p>新的开始，从这里记录。</p>
+  </main>
+</body>
+</html>
